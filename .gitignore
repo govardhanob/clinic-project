@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+*.log
+
+# Virtual env
+venv/
+env/
+
+# Django
+*.pyc
+db.sqlite3
+media/
+staticfiles/
+
+# React
+frontend/node_modules/
+frontend/build/
+
+# VSCode
+.vscode/
+
+# Mac/Linux
+.DS_Store
